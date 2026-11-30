@@ -49,6 +49,7 @@ appveyor
 APRV
 Aqj
 archunit
+archunitverifymethod
 arity
 Arquillian
 arraybracketnowhitespace
@@ -391,7 +392,6 @@ eot
 equalsavoidnull
 equalshashcode
 equalsverifier
-erial
 ERRORLEVEL
 errorprone
 esac
@@ -557,7 +557,6 @@ hashtable
 hazelcast
 hbase
 hcoles
-Headerjava
 Hejl
 HEXCHARS
 hexliteralcase
@@ -1523,7 +1522,6 @@ Vuillamy
 Wadl
 Wakelock
 walkthrough
-Warni
 Weakento
 Webflow
 webjar
