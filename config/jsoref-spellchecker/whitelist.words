@@ -127,7 +127,6 @@ BSR
 Bsubscribe
 btn
 btnfrs
-buf
 bugdatabase
 Bugzilla
 buildkite
@@ -290,7 +289,6 @@ dependabot
 deprecatedtag
 deque
 descendanttoken
-descr
 Deserializable
 designforextension
 destfile
@@ -577,7 +575,6 @@ httpcomponents
 HXKS
 hyperlink
 hz
-iae
 IAOM
 ico
 icu
@@ -1379,7 +1376,6 @@ Taglib
 taglist
 taskdef
 tbody
-tcr
 td
 teamcity
 technotes
