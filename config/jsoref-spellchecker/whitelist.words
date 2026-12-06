@@ -34,6 +34,7 @@ annotationwithoutjavadoc
 anoninner
 anoninnerlength
 antfile
+antipattern
 antlib
 antlr
 ANTLRv
@@ -91,7 +92,6 @@ avoidstaticimport
 Awarns
 aws
 awt
-azurewebsites
 Backquote
 backticks
 baeldung
@@ -529,6 +529,7 @@ gpgv
 gradle
 gradlew
 graphicsenv
+grazi
 grep
 grepped
 groovyism
@@ -547,7 +548,7 @@ gz
 hadoop
 hamcrest
 Haml
-Hardcoded
+hardcoded
 hashcode
 hashtable
 hazelcast
@@ -1244,7 +1245,6 @@ salto
 Saludo
 Sameline
 sariflogger
-sarifweb
 savemaster
 savepull
 saverefs
@@ -1271,6 +1271,7 @@ sevntu
 shellcheck
 shengchen
 Shiell
+shortcodes
 sickboy
 simplestatements
 Simplifiable
@@ -1323,7 +1324,6 @@ stackoverflowerror
 stacktrace
 standalone
 staticvariablename
-stdin
 Stdlib
 stdout
 sthref
@@ -1374,6 +1374,7 @@ tac
 tagconventions
 Taglib
 taglist
+tanvd
 taskdef
 tbody
 td

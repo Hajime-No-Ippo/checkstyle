@@ -480,7 +480,7 @@
       <artifactId>slf4j-api</artifactId>
       <version>${slf4j.version}</version>
       <!-- Compile scope only so that "requires org.slf4j" in module-info.java resolves;
-           no Checkstyle code imports slf4j, it is needed at runtime by org.reflections. -->
+           no Checkstyle code imports SLF4J, it is needed at runtime by org.reflections. -->
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -1242,8 +1242,6 @@
                              com.puppycrawl.tools.checkstyle.gui.TreeTableModelAdapter.UpdatingTreeModelListener
                     </exclude>
                     <!-- Metadata Generator related classes -->
-                    <exclude>com.puppycrawl.tools.checkstyle.meta.ModuleDetails*</exclude>
-                    <exclude>com.puppycrawl.tools.checkstyle.meta.ModulePropertyDetails</exclude>
                     <exclude>com.puppycrawl.tools.checkstyle.meta.XmlMeta*</exclude>
                     <!-- OS specific utility providing class -->
                     <exclude>com.puppycrawl.tools.checkstyle.utils.OsSpecificUtil</exclude>
@@ -1258,21 +1256,6 @@
                       <counter>BRANCH</counter>
                       <value>COVEREDRATIO</value>
                       <minimum>1.00</minimum>
-                    </limit>
-                  </limits>
-                </rule>
-                <rule>
-                  <element>CLASS</element>
-                  <includes>
-                    <include>
-                      com.puppycrawl.tools.checkstyle.meta.ModulePropertyDetails
-                    </include>
-                  </includes>
-                  <limits>
-                    <limit>
-                      <counter>LINE</counter>
-                      <value>COVEREDRATIO</value>
-                      <minimum>0.70</minimum>
                     </limit>
                   </limits>
                 </rule>
@@ -2086,6 +2069,7 @@
                 <exclude>check-unused-test-inputs-ignore.txt</exclude>
                 <exclude>checker-framework-suppressions/**</exclude>
                 <exclude>codenarc-rules.groovy.txt</exclude>
+                <exclude>error-prone-suppressions/**</exclude>
                 <exclude>google-java-format/**</exclude>
                 <exclude>intellij-idea-inspections.properties</exclude>
                 <exclude>java-regexp.header</exclude>
@@ -2096,6 +2080,7 @@
                 <exclude>markdownlint.rb</exclude>
                 <exclude>openrewrite-recipes-checkstyle.properties</exclude>
                 <exclude>org.eclipse.jdt.core.prefs</exclude>
+                <exclude>pitest-suppressions/**</exclude>
                 <exclude>search-index-schema.json</exclude>
                 <exclude>projects-to-test/**</exclude>
                 <exclude>qodana.yml</exclude>
@@ -2115,6 +2100,45 @@
                 <include>**/*.xml</include>
               </includes>
               <systemId>config/checker-framework-suppressions.xsd</systemId>
+            </validationSet>
+            <validationSet>
+              <validating>true</validating>
+              <dir>config/pitest-suppressions</dir>
+              <includes>
+                <include>**/*.xml</include>
+              </includes>
+              <systemId>config/pitest-suppressions.xsd</systemId>
+            </validationSet>
+            <validationSet>
+              <validating>true</validating>
+              <dir>config/error-prone-suppressions</dir>
+              <includes>
+                <include>**/*.xml</include>
+              </includes>
+              <systemId>config/error-prone-suppressions.xsd</systemId>
+            </validationSet>
+            <validationSet>
+              <validating>true</validating>
+              <dir>config</dir>
+              <includes>
+                <include>benchmark-config.xml</include>
+                <include>benchmark-javadoc-config.xml</include>
+                <include>checkstyle-checks.xml</include>
+                <include>checkstyle-examples-checks.xml</include>
+                <include>checkstyle-examples-suppressions.xml</include>
+                <include>checkstyle-input-checks.xml</include>
+                <include>checkstyle-input-suppressions.xml</include>
+                <include>checkstyle-non-main-files-checks.xml</include>
+                <include>checkstyle-non-main-files-suppressions.xml</include>
+                <include>checkstyle-resources-checks.xml</include>
+                <include>checkstyle-resources-suppressions.xml</include>
+                <include>checkstyle-sevntu-checks.xml</include>
+                <include>import-control-test.xml</include>
+                <include>import-control.xml</include>
+                <include>sevntu-suppressions.xml</include>
+                <include>suppressions-xpath.xml</include>
+                <include>suppressions.xml</include>
+              </includes>
             </validationSet>
             <validationSet>
               <validating>true</validating>
