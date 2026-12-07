@@ -203,6 +203,7 @@ codecov
 codehaus
 codenarc
 codeql
+codeselector
 codeselectorpresentation
 codestyle
 COLGROUP
@@ -831,6 +832,7 @@ mebigfatguy
 mega
 membername
 meminitial
+metacharacter
 metadata
 Metaspace
 methodcount
