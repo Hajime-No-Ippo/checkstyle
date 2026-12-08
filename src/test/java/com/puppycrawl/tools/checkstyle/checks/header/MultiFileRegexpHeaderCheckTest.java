@@ -219,6 +219,19 @@ public class MultiFileRegexpHeaderCheckTest extends AbstractModuleTestSupport {
     }
 
     @Test
+    public void testHeaderSameSizeAsFileWithMismatch() throws Exception {
+        final String[] expected = {
+            "2: " + getCheckMessage(MSG_HEADER_MISMATCH, "^// line 2$",
+                    getPath("InputRegexpHeaderSameSize.header")),
+        };
+
+        verifyWithInlineConfigParserSeparateConfigAndTarget(
+                getPath("InputRegexpHeaderSameSize.java"),
+                getPath("InputRegexpHeaderSameSizeMismatch.java"),
+                expected);
+    }
+
+    @Test
     public void testAllHeaderLinesMatchedExactly() throws Exception {
         verifyWithInlineConfigParserSeparateConfigAndTarget(
                 getPath("InputRegexpHeaderIgnoreExactMatchConfig.java"),
@@ -592,7 +605,7 @@ public class MultiFileRegexpHeaderCheckTest extends AbstractModuleTestSupport {
                     check.setHeaderFiles((String) null);
                 });
         assertWithMessage("Exception message mismatch for null header path")
-                .that(thrown.getMessage()).isEqualTo("Header file is not set");
+                .that(thrown.getMessage()).isEqualTo("Header file is not set: null");
     }
 
     @Test
