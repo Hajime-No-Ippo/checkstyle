@@ -24,10 +24,12 @@ amazonaws
 amd
 androidx
 annotateddeclarationvisibility
+annotationgood
 annotationlocation
 annotationnojavadoc
 annotationnonjavadoc
 annotationonsameline
+annotationsameline
 annotationusestyle
 annotationutil
 annotationwithoutjavadoc
@@ -901,6 +903,7 @@ multithreading
 muntasir
 musl
 mutableexception
+mutationtest
 MVC
 mvn
 mvnrepository
@@ -1015,6 +1018,7 @@ OOL
 oopsla
 OOQ
 opencollective
+opengood
 openjdk
 openjdkannotationlocation
 openjdkmethodparameteralignment
