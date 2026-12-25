@@ -865,7 +865,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-source-plugin</artifactId>
-          <version>3.4.0</version>
+          <version>3.5.0</version>
           <executions>
             <execution>
               <id>attach-sources</id>
@@ -5568,6 +5568,13 @@
                 <!-- CheckUtil#getNextNonCommentAst and CheckUtil#isTerminated -->
                 <param>
                   com.puppycrawl.tools.checkstyle.checks.coding.FallThroughCheckTest
+                </param>
+                <!-- TokenUtil#isOfType fixed-arity overloads -->
+                <param>
+                  com.puppycrawl.tools.checkstyle.checks.blocks.GoogleRightCurlyCheckTest
+                </param>
+                <param>
+                  com.puppycrawl.tools.checkstyle.checks.imports.UnusedImportsCheckTest
                 </param>
                 <param>
                   com.puppycrawl.tools.checkstyle.checks.coding.RequireThisCheckTest
