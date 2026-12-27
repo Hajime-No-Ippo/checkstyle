@@ -237,7 +237,7 @@
     <checkerframework.version>4.5.0</checkerframework.version>
     <jspecify.version>1.0.1</jspecify.version>
     <error-prone.version>2.54.0</error-prone.version>
-    <error-prone-support.version>0.31.0</error-prone-support.version>
+    <error-prone-support.version>0.32.0</error-prone-support.version>
     <error-prone.configuration-args>
       -Xep:AmbiguousJsonCreator:ERROR
       -Xep:AssertJNullnessAssertion:ERROR
@@ -1801,7 +1801,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-failsafe-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <configuration>
           <useModulePath>false</useModulePath>
           <includes>
@@ -1840,7 +1840,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <configuration>
           <useModulePath>false</useModulePath>
           <systemPropertyVariables>
@@ -2408,7 +2408,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-report-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <reportSets>
           <reportSet>
             <reports>
@@ -4225,6 +4225,8 @@
               </targetClasses>
               <targetTests>
                 <param>com.puppycrawl.tools.checkstyle.checks.javadoc.*</param>
+                <!-- Legacy tag metadata is exercised by the parser utility tests. -->
+                <param>com.puppycrawl.tools.checkstyle.utils.JavadocUtilTest</param>
               </targetTests>
               <avoidCallsTo>
                 <avoidCallsTo>com.puppycrawl.tools.checkstyle.utils.NullUtil</avoidCallsTo>
